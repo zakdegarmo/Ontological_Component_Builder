@@ -1,0 +1,5 @@
+{
+  "name": "Ontological Component Builder",
+  "description": "An application that uses a structured, ontological description to generate React UI components with the Gemini API, based on the DOOR (DataObject-Operational-Relations) concept.",
+  "requestFramePermissions": []
+}
